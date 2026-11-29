@@ -1,0 +1,44 @@
+{
+  "checked_utc": "2026-11-29T13:12:23.791754+00:00",
+  "checks": [
+    {
+      "goal": "left",
+      "boundary": 0,
+      "native_hash_match": true,
+      "swap_field_match": true
+    },
+    {
+      "goal": "left",
+      "boundary": 80,
+      "native_hash_match": true,
+      "swap_field_match": true
+    },
+    {
+      "goal": "front",
+      "boundary": 0,
+      "native_hash_match": true,
+      "swap_field_match": true
+    },
+    {
+      "goal": "front",
+      "boundary": 80,
+      "native_hash_match": true,
+      "swap_field_match": true
+    },
+    {
+      "goal": "right",
+      "boundary": 0,
+      "native_hash_match": true,
+      "swap_field_match": true
+    },
+    {
+      "goal": "right",
+      "boundary": 80,
+      "native_hash_match": true,
+      "swap_field_match": true
+    }
+  ],
+  "initial_swap_matches_mu150_all3": true,
+  "weights_unchanged": true,
+  "protocol_sha256": "f8c7204aa27be54f54295da7e28be79ac2a8521059cf6c744bbe8ddb2f8877e0"
+}

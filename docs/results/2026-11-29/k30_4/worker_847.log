@@ -1,0 +1,22 @@
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/lzx/cl_binding_stage2a/.venv/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+WARNING:robosuite_logs:To setup, run: python /home/lzx/cl_binding_stage2a/.venv/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Local assets not found. Downloading from HuggingFace Hub...
+Assets already downloaded at /home/lzx/.cache/libero/assets
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+EPISODE 847 left 0 ['right'] False 20.4
+EPISODE 847 left 40 ['front'] False 19.6
+EPISODE 847 left 80 ['back'] False 18.8
+EPISODE 847 left 120 ['right'] False 20.1
+EPISODE 847 front 0 ['right'] False 18.6
+EPISODE 847 front 40 ['right'] False 19.0
+EPISODE 847 front 80 ['front'] True 18.3
+EPISODE 847 front 120 ['right'] False 14.7

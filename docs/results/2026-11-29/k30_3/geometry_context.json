@@ -1,0 +1,38 @@
+{
+  "lr_front_1000": {
+    "old_goals": [
+      "left",
+      "right"
+    ],
+    "new_goal": "front",
+    "old_midpoint_xy_m": [
+      -0.410197,
+      -0.139015
+    ],
+    "new_goal_xy_m": [
+      -0.372867,
+      -0.137315
+    ],
+    "new_goal_distance_to_old_segment_mm": 37.32999999999998,
+    "new_goal_projection_fraction_on_old_segment": 0.5058843890619591,
+    "note": "Target-centre geometry only; averaging velocity fields does not imply following a straight line between these centres."
+  },
+  "lf_right_1000": {
+    "old_goals": [
+      "left",
+      "front"
+    ],
+    "new_goal": "right",
+    "old_midpoint_xy_m": [
+      -0.391532,
+      -0.21038999999999997
+    ],
+    "new_goal_xy_m": [
+      -0.410197,
+      0.005434999999999995
+    ],
+    "new_goal_distance_to_old_segment_mm": 147.5503012535047,
+    "new_goal_projection_fraction_on_old_segment": 1.8556710287522742,
+    "note": "Target-centre geometry only; averaging velocity fields does not imply following a straight line between these centres."
+  }
+}

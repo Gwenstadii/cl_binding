@@ -32,7 +32,7 @@ def main(run):
         for j in range(4):
             ax.errorbar(j,med[j],yerr=[[med[j]-ci[0,j]],[ci[1,j]-med[j]]],fmt='o',color=colors[j],capsize=5,markersize=8)
         ax.axhline(0,color='#777',lw=.7)
-        ax.set_xticks(range(4),['Parent','Mean updated','Residual updated','Late'])
+        ax.set_xticks(range(4),['Parent new prompt','Mean updated','Residual updated','Late model'])
         ax.set_ylabel('Book progress toward new goal (mm)')
         ax.set_title(f'{title}: same grasped source states (n={len(rs)})',loc='left',fontweight='bold')
         ax.grid(axis='y',alpha=.15)
@@ -45,15 +45,17 @@ def main(run):
             ax.annotate(goal.capitalize(),c,xytext=(5,6),textcoords='offset points',fontsize=10)
         ax.scatter(*start,color='#222',s=30)
         ax.annotate('Common start',start,xytext=(5,-14),textcoords='offset points',fontsize=9)
+        labels=dict(parentA='Parent Left',parentB='Parent '+p['profiles'][profile]['old'][1].capitalize(),
+                    meanP='Parent mean',meanF='Late mean')
         for mode,color in [('parentA','#999999'),('parentB','#bb9c70'),('meanP','#267b96'),('meanF','#497b59')]:
             delta=np.mean([r['branches'][mode]['snapshots']['30']['book_displacement'][:2] for r in rs],axis=0)*1000
-            ax.quiver(start[0],start[1],delta[0],delta[1],angles='xy',scale_units='xy',scale=1,color=color,width=.009,label=mode)
+            ax.quiver(start[0],start[1],delta[0],delta[1],angles='xy',scale_units='xy',scale=1,color=color,width=.009,label=labels[mode])
             ax.scatter(start[0]+delta[0],start[1]+delta[1],s=20,color=color)
         ax.set_aspect('equal',adjustable='datalim')
         ax.set_xlabel('World x (mm)');ax.set_ylabel('World y (mm)')
         ax.set_title('Mean book displacement over 30 steps',loc='left')
         ax.grid(alpha=.15);ax.legend(frameon=False,fontsize=9)
-    fig.suptitle('K30-3 | Learning changes in mean and conditional response',fontsize=16,fontweight='bold')
+    fig.suptitle('K30-3 | Same LR-native states at action 80',fontsize=16,fontweight='bold')
     fig.savefig(run/'learning_decomposition.png',dpi=180)
     fig.savefig(run/'learning_decomposition.svg')
     plt.close(fig)

@@ -64,6 +64,18 @@ def main(run):
                 mp=(arrays['R_A']+arrays['R_B'])/2;mf=(arrays['F_A']+arrays['F_B'])/2
                 error=np.max(np.abs((mf-mp)+((arrays['F_Q']-mf)-(arrays['R_Q']-mp))-(arrays['F_Q']-arrays['R_Q'])))
                 maxerror=max(maxerror,float(error));assert error<2e-6
+                dm=mf-mp
+                da=arrays['F_A']-arrays['R_A'];db=arrays['F_B']-arrays['R_B']
+                dd=(da-db)/2
+                r['old_response_change']={}
+                for channel,sl in [('translation',slice(0,3)),('effective7',slice(0,7))]:
+                    common,contrast=dm[...,sl].astype(np.float64),dd[...,sl].astype(np.float64)
+                    energy_common=float(np.sum(common**2));energy_contrast=float(np.sum(contrast**2))
+                    r['old_response_change'][channel]=dict(
+                        common_energy_fraction=energy_common/max(energy_common+energy_contrast,1e-30),
+                        cosine_old_A_B_updates=exp.m.cosine(da[...,sl],db[...,sl]),
+                        cosine_late_A_new=exp.m.cosine(arrays['F_A'][...,sl],arrays['F_Q'][...,sl]),
+                        cosine_late_B_new=exp.m.cosine(arrays['F_B'][...,sl],arrays['F_Q'][...,sl]))
                 fieldchecks+=10
                 assert set(r['branches'])==set(p['modes'])
                 starts=[]
@@ -107,6 +119,8 @@ def main(run):
         for label,rs in [('all',rr),('grasped_predecision',[r for r in rr if r['status']['stable_grasp'] and not r['status']['pre_first']])]:
             if not rs: continue
             out=dict(zip(('profile','source_profile','source_arm','boundary'),key),subset=label,n=len(rs),ids=[r['init'] for r in rs],effects={},bias={})
+            out['old_response_change']={channel:{k:float(np.median([r['old_response_change'][channel][k] for r in rs]))
+                for k in rs[0]['old_response_change'][channel]} for channel in ('translation','effective7')}
             for step in ('10','20','30'):
                 effects=defaultdict(list)
                 for r in rs:
@@ -129,6 +143,16 @@ def main(run):
     write(run/'learning_attribution.json',dict(groups=groups,unit='mm of book XY progress toward requested new goal',
         uncertainty='5000 paired-state bootstrap resamples per fixed source/model/subset. Does not estimate training-seed uncertainty. Source strata share initial states.',
         decomposition='Symmetric allocation is average effect over both backgrounds; both conditional effects and interaction also reported.'))
+    geometry={}
+    for pr,cp in p['profiles'].items():
+        a,c,n=[np.asarray(p['geometry'][g]['centre'][:2]) for g in (*cp['old'],cp['goals'][-1])]
+        fraction=float((n-a)@(c-a)/((c-a)@(c-a)))
+        nearest=a+np.clip(fraction,0,1)*(c-a)
+        geometry[pr]=dict(old_goals=cp['old'],new_goal=cp['goals'][-1],old_midpoint_xy_m=((a+c)/2).tolist(),
+            new_goal_xy_m=n.tolist(),new_goal_distance_to_old_segment_mm=float(np.linalg.norm(n-nearest))*1000,
+            new_goal_projection_fraction_on_old_segment=fraction,
+            note='Target-centre geometry only; averaging velocity fields does not imply following a straight line between these centres.')
+    write(run/'geometry_context.json',geometry)
     audit=dict(audited_utc=datetime.now(timezone.utc).isoformat(),banks=320,source_state_noise_pairs=160,
         physical_branches=2560,action_blocks_verified=blocks,euler_field_inputs_verified=fieldchecks,
         parameter_markers=100,parameter_checks=True,all_physical_snapshots_recomputed=True,

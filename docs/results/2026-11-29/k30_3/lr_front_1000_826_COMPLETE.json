@@ -1,0 +1,16 @@
+{
+  "profile": "lr_front_1000",
+  "init": 826,
+  "banks": 2,
+  "branches": 16,
+  "weights_unchanged": true,
+  "weights_fingerprints": [
+    "192983db2e9099f30d2070f00e9ed59887368ff73cb8b19b37489d10dc8b6ec7",
+    "48d3709fababb46aa40340934bcedc0c236f835cbb406823261e495afc478d20"
+  ],
+  "protocol_sha256": "5d60022971e3becfaa60cff7a6ec95e86be68dd8d543fe0c4892a52adf976b30",
+  "files": {
+    "probe_lr_front_1000_826.jsonl.gz": "8d4ba7480b758cd118ca544d405e2add487574a9ccc1eef85ac53c9a870b394c",
+    "fields_lr_front_1000_826.npz": "aa8f714efc599a8792a010af075afa5015e3f06611810c0f0d308a24ac39a8ff"
+  }
+}

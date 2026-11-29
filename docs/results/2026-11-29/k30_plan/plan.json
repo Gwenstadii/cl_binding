@@ -1,7 +1,7 @@
 {
   "name": "K30",
   "date": "2026-11-29",
-  "status": "designed_not_launched",
+  "status": "deferred_by_user",
   "new_training_steps": 0,
   "new_model_forwards": 0,
   "new_rollouts": 0,
@@ -250,5 +250,7 @@
       }
     }
   },
-  "source_protocol": "docs/results/2026-11-26/k25_factorial50/protocol.json"
+  "source_protocol": "docs/results/2026-11-26/k25_factorial50/protocol.json",
+  "deferred_reason": "Focus on K30-2 mechanistic analysis of LF->Right vs LR->Front, do not launch conditional recovery methods",
+  "current_experiment": "docs/K30-2.md"
 }

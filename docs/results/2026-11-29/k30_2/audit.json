@@ -1,0 +1,15 @@
+{
+  "audited_utc": "2026-11-29T07:44:16.830107+00:00",
+  "phase_episodes": 400,
+  "probe_banks": 320,
+  "micro_branches": 2240,
+  "paired_state_noise_banks": 160,
+  "action_blocks_verified": 22720,
+  "prefix_checks": 400,
+  "unit_markers": 100,
+  "parameter_checks_passed": true,
+  "all_summary_counts_recomputed": true,
+  "raw_field_identities_checked": true,
+  "micro_progress_recomputed": true,
+  "no_failure_files": true
+}

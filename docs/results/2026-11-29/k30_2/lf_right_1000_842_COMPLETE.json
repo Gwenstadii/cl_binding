@@ -1,0 +1,16 @@
+{
+  "profile": "lf_right_1000",
+  "init": 842,
+  "phase_episodes": 4,
+  "banks": 0,
+  "micro_branches": 0,
+  "weights_unchanged": true,
+  "weights_fingerprints": [
+    "9f4f62616aa07bd3eff6dfb2d158a97715fe977ebc5f25d46862eaadceda404f",
+    "379c7b50494d89eb5758eec200a06e9684e426cc2bb6452d6d25ab6287549bdf"
+  ],
+  "protocol_sha256": "e2907ddbcab1a21ec5f866a6d4d5732ca330630955eabae4534159626180983b",
+  "files": {
+    "phase_lf_right_1000_842.jsonl.gz": "c6710a83f4a88cfcbb950f8353d04e3f75f7d6de5dac0b216e700db4098097a4"
+  }
+}

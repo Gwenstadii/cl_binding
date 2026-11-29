@@ -1,0 +1,431 @@
+{
+  "status": "complete",
+  "phase": {
+    "lr_front_1000": {
+      "0": {
+        "geometric_correct": 39,
+        "final400_success": 34,
+        "hold45of50": 34,
+        "n": 50,
+        "ever": 35,
+        "already_first_before_window": 0,
+        "paired_vs_native": {
+          "geometric_correct": {
+            "gained": [
+              818,
+              823,
+              824,
+              843,
+              849
+            ],
+            "lost": [
+              801,
+              810,
+              821,
+              834,
+              841
+            ]
+          },
+          "final400_success": {
+            "gained": [
+              804,
+              814,
+              823,
+              824,
+              829,
+              843,
+              849
+            ],
+            "lost": [
+              801,
+              815,
+              834,
+              836,
+              841
+            ]
+          }
+        }
+      },
+      "40": {
+        "geometric_correct": 41,
+        "final400_success": 31,
+        "hold45of50": 30,
+        "n": 50,
+        "ever": 35,
+        "already_first_before_window": 0,
+        "paired_vs_native": {
+          "geometric_correct": {
+            "gained": [
+              817,
+              818,
+              824,
+              825,
+              830,
+              843,
+              849
+            ],
+            "lost": [
+              801,
+              810,
+              821,
+              826,
+              839
+            ]
+          },
+          "final400_success": {
+            "gained": [
+              804,
+              825,
+              840,
+              845,
+              849
+            ],
+            "lost": [
+              801,
+              812,
+              826,
+              834,
+              836,
+              839
+            ]
+          }
+        }
+      },
+      "80": {
+        "geometric_correct": 50,
+        "final400_success": 29,
+        "hold45of50": 29,
+        "n": 50,
+        "ever": 33,
+        "already_first_before_window": 0,
+        "paired_vs_native": {
+          "geometric_correct": {
+            "gained": [
+              817,
+              818,
+              823,
+              824,
+              825,
+              830,
+              831,
+              832,
+              835,
+              843,
+              849
+            ],
+            "lost": []
+          },
+          "final400_success": {
+            "gained": [
+              804,
+              814,
+              817,
+              818,
+              821,
+              823,
+              825,
+              829,
+              830,
+              831,
+              832,
+              835,
+              845,
+              849
+            ],
+            "lost": [
+              801,
+              802,
+              805,
+              809,
+              811,
+              812,
+              815,
+              819,
+              820,
+              826,
+              828,
+              834,
+              839,
+              842,
+              844,
+              846,
+              847
+            ]
+          }
+        }
+      },
+      "120": {
+        "geometric_correct": 34,
+        "final400_success": 20,
+        "hold45of50": 20,
+        "n": 50,
+        "ever": 26,
+        "already_first_before_window": 2,
+        "paired_vs_native": {
+          "geometric_correct": {
+            "gained": [
+              818
+            ],
+            "lost": [
+              801,
+              803,
+              810,
+              821,
+              827,
+              840
+            ]
+          },
+          "final400_success": {
+            "gained": [],
+            "lost": [
+              801,
+              803,
+              807,
+              808,
+              809,
+              812,
+              815,
+              822,
+              827,
+              828,
+              836,
+              846
+            ]
+          }
+        }
+      }
+    },
+    "lf_right_1000": {
+      "0": {
+        "geometric_correct": 49,
+        "final400_success": 36,
+        "hold45of50": 36,
+        "n": 50,
+        "ever": 37,
+        "already_first_before_window": 0,
+        "paired_vs_native": {
+          "geometric_correct": {
+            "gained": [
+              803,
+              813,
+              816,
+              831,
+              832,
+              844,
+              846
+            ],
+            "lost": [
+              810
+            ]
+          },
+          "final400_success": {
+            "gained": [
+              803,
+              804,
+              813,
+              818,
+              826,
+              832,
+              838,
+              839,
+              844,
+              846,
+              847,
+              849
+            ],
+            "lost": [
+              801,
+              806,
+              810,
+              815,
+              830,
+              842,
+              845
+            ]
+          }
+        }
+      },
+      "40": {
+        "geometric_correct": 40,
+        "final400_success": 22,
+        "hold45of50": 21,
+        "n": 50,
+        "ever": 22,
+        "already_first_before_window": 0,
+        "paired_vs_native": {
+          "geometric_correct": {
+            "gained": [
+              803
+            ],
+            "lost": [
+              817,
+              824,
+              830,
+              843
+            ]
+          },
+          "final400_success": {
+            "gained": [
+              803,
+              804,
+              805,
+              822,
+              826,
+              836,
+              838,
+              839,
+              847,
+              849
+            ],
+            "lost": [
+              800,
+              801,
+              807,
+              808,
+              809,
+              814,
+              817,
+              820,
+              824,
+              825,
+              828,
+              833,
+              834,
+              835,
+              840,
+              841,
+              843,
+              845,
+              848
+            ]
+          }
+        }
+      },
+      "80": {
+        "geometric_correct": 0,
+        "final400_success": 0,
+        "hold45of50": 0,
+        "n": 50,
+        "ever": 0,
+        "already_first_before_window": 0,
+        "paired_vs_native": {
+          "geometric_correct": {
+            "gained": [],
+            "lost": [
+              800,
+              801,
+              802,
+              804,
+              805,
+              806,
+              807,
+              808,
+              809,
+              810,
+              811,
+              812,
+              814,
+              815,
+              817,
+              818,
+              819,
+              820,
+              821,
+              822,
+              823,
+              824,
+              825,
+              826,
+              827,
+              828,
+              829,
+              830,
+              833,
+              834,
+              835,
+              836,
+              837,
+              838,
+              839,
+              840,
+              841,
+              842,
+              843,
+              845,
+              847,
+              848,
+              849
+            ]
+          },
+          "final400_success": {
+            "gained": [],
+            "lost": [
+              800,
+              801,
+              802,
+              806,
+              807,
+              808,
+              809,
+              810,
+              812,
+              814,
+              815,
+              817,
+              819,
+              820,
+              821,
+              824,
+              825,
+              827,
+              828,
+              829,
+              830,
+              833,
+              834,
+              835,
+              837,
+              840,
+              841,
+              842,
+              843,
+              845,
+              848
+            ]
+          }
+        }
+      },
+      "120": {
+        "geometric_correct": 43,
+        "final400_success": 30,
+        "hold45of50": 29,
+        "n": 50,
+        "ever": 30,
+        "already_first_before_window": 43,
+        "paired_vs_native": {
+          "geometric_correct": {
+            "gained": [],
+            "lost": []
+          },
+          "final400_success": {
+            "gained": [
+              818,
+              839,
+              847
+            ],
+            "lost": [
+              800,
+              810,
+              821,
+              834
+            ]
+          }
+        }
+      }
+    }
+  },
+  "phase_episodes": 400,
+  "probe_banks": 320,
+  "micro_branches": 2240,
+  "protocol_sha256": "e2907ddbcab1a21ec5f866a6d4d5732ca330630955eabae4534159626180983b"
+}

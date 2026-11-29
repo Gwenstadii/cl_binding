@@ -1,0 +1,19 @@
+{
+  "profile": "back3000",
+  "init": 827,
+  "episodes": 36,
+  "new_episodes": 36,
+  "sha256": "39701a4b520b87c9bbef2a9ee984787c6593559462f5a78baebdc70efcf9b39e",
+  "weights_unchanged": true,
+  "protocol_sha256": "d103ee8a37a7597a4975b4c8286efb2c6ee13ea392e5cf34d98644da65b4f0a0",
+  "gates": {
+    "archive_prefix_bitwise": [
+      "parallel150",
+      "whole150",
+      "native"
+    ],
+    "alpha1_native_identity": true,
+    "alpha1_whole_equals_mu": true,
+    "finite_full32": true
+  }
+}

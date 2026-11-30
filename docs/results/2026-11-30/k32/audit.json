@@ -1,0 +1,23 @@
+{
+  "audited_utc": "2026-11-30T05:42:05.411601+00:00",
+  "calibration_banks": 750,
+  "full_euler_inputs": 7500,
+  "driver_counts": {
+    "N": 250,
+    "A": 250,
+    "B": 250
+  },
+  "distinct_calibration_observation_signatures": 650,
+  "episodes": 240,
+  "action_blocks_verified": 9600,
+  "learned_episodes_without_P_queries": 120,
+  "model_files_and_runtime_pins_verified": true,
+  "frozen_parameters_verified": true,
+  "map_coefficients_recomputed_exact": true,
+  "historical_test_metrics_recomputed": true,
+  "pilot_initial_states_disjoint_from_registered_history": true,
+  "all_pilot_metrics_recomputed": true,
+  "summary_recomputed_identical": true,
+  "no_failed_files": true,
+  "audit_program_sha256": "7231d2e6c3845f00966c01b86c01960685d696746d5a20c1ba70942d2703ed55"
+}

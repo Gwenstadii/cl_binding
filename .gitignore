@@ -21,6 +21,8 @@
 *.pth
 *.ckpt
 *.onnx
+# K32 learned response-map coefficients stay with local/server model artifacts.
+/docs/results/2026-11-30/k32/map_*.json
 *.memmap
 *.arrow
 *.parquet

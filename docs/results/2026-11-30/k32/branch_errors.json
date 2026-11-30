@@ -1,0 +1,35 @@
+{
+  "scope": "Historical test inputs; all10 Euler, first10 positions x7",
+  "identity": "Average squared A/B error = mean squared error + half-difference squared error",
+  "warning": "Output reconstruction error allocation, not physical causal contribution or semantic information percentage",
+  "conditions": {
+    "native": {
+      "mean_error2": 83842.20978947027,
+      "difference_error2": 4515.864150106179,
+      "old_pair_average_error2": 88358.07393957645,
+      "mean_error_fraction": 0.9488913242586711,
+      "difference_error_fraction": 0.051108675741328935
+    },
+    "fixed": {
+      "mean_error2": 0.0,
+      "difference_error2": 4103.971311841414,
+      "old_pair_average_error2": 4103.971311841414,
+      "mean_error_fraction": 0.0,
+      "difference_error_fraction": 1.0
+    },
+    "old_only": {
+      "mean_error2": 42778.754221740775,
+      "difference_error2": 3219.428390530708,
+      "old_pair_average_error2": 45998.18261227152,
+      "mean_error_fraction": 0.9300096610844826,
+      "difference_error_fraction": 0.06999033891551663
+    },
+    "joint": {
+      "mean_error2": 47373.9097906594,
+      "difference_error2": 4776.06971581149,
+      "old_pair_average_error2": 52149.97950647089,
+      "mean_error_fraction": 0.9084166521058966,
+      "difference_error_fraction": 0.09158334789410347
+    }
+  }
+}

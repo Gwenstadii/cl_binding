@@ -8,6 +8,7 @@
 
 - `protocol.json`、`calibration_cases.json`、`pilot_cases.json`：启动前设置、模型完整身份、历史分组与新初态。
 - `fit.json`、`FIT_COMPLETE.json`、`branch_errors.json`：选模、历史评估与共同／条件项重建误差。
+- `posthoc_tradeoff.json`：原实验后新增的只读分析，固定原算子比较拟合／开发／历史评估误差及响应层支路交换；不属于原196文件归档，不是新增物理回合。
 - `summary.json`、`paired_uncertainty.json`：完整逐句、成组与逐初态新任务得失；bootstrap只反映固定模型下的状态不确定性。
 - `pilot_*.jsonl.gz`及完成标记：全部240条完整400步轨迹。
 - `calibration_*.npz`及完成标记：50份完整响应数组，包含所有7500个输入的50×32场。npz不随Git提交，已下载并保留服务器原件。

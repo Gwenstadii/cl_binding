@@ -1,0 +1,17 @@
+{
+  "audited_utc": "2026-11-29T12:27:06.023302+00:00",
+  "banks": 320,
+  "source_state_noise_pairs": 160,
+  "physical_branches": 2560,
+  "action_blocks_verified": 7680,
+  "euler_field_inputs_verified": 3200,
+  "parameter_markers": 100,
+  "parameter_checks": true,
+  "all_physical_snapshots_recomputed": true,
+  "summary_recomputed_identical": true,
+  "max_field_identity_error": 0,
+  "native_parent_paths_verified_bitwise": true,
+  "no_failed_files": true,
+  "program_sha256": "9dac0614af40b2ab4305d633de8c544256366875e42f9c2976d0d868ec0f8f09",
+  "audit_program_sha256": "5d29183a5d7119d7ea6871f4149a02d87308c995e12032800b8921bc86ddd7ee"
+}

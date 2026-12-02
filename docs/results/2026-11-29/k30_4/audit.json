@@ -1,0 +1,18 @@
+{
+  "audited_utc": "2026-11-29T13:37:08.910443+00:00",
+  "new_episodes": 400,
+  "reused_episodes": 500,
+  "total_rows": 900,
+  "action_blocks_verified": 36000,
+  "prefixes_verified": 600,
+  "parameter_markers": 50,
+  "weights_unchanged": true,
+  "all_reused_traces_match_pinned_sources": true,
+  "all_first_and_terminal_metrics_recomputed": true,
+  "summary_recomputed_identical": true,
+  "right_matches_K30_2": true,
+  "all_late_first_events_preserved": true,
+  "no_failed_files": true,
+  "program_sha256": "feaf8472b7c368924c527def7b65b69e39f159a61e638d8a85bda35393d6d44b",
+  "audit_program_sha256": "c5232d049b4ebcb15401c511a9ae067fc36eb492e1d3f9d30f17b38081967fd9"
+}

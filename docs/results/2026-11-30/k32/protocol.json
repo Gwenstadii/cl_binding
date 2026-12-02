@@ -1,0 +1,375 @@
+{
+  "name": "K32",
+  "created_utc": "2026-11-30T05:20:47.132137+00:00",
+  "profiles": {
+    "lf_right_1000": {
+      "kind": "three",
+      "old": [
+        "left",
+        "front"
+      ],
+      "goals": [
+        "left",
+        "front",
+        "right"
+      ],
+      "models": {
+        "parent": "/home/lzx/cl_binding_stage2a/outputs/r0/dual_left_front_20261023_01/checkpoints/012000",
+        "executor": "/home/lzx/cl_binding/.server/k25_order_restore_20261122_01/lf_right_train/001000.safetensors",
+        "parent_sha256": "15df8ed2839c281ba5d55b411b43a15177013b4d12b0e5cb98baefdcd60313f7",
+        "executor_sha256": "366cb4413a26e8a1df333a50ea6b6d50be182ccee01da0de88fb2b520cce8c32",
+        "continuation_note": "K25 existing1000 stream"
+      },
+      "alpha": 1.2780091762542725,
+      "gain_source": {
+        "alpha": 1.2780091762542725,
+        "source": "/home/lzx/cl_binding/.server/k25_parallel_20261123_01/calibration_lf_right_1000.json",
+        "sha256": "841a81152a9b9f786174c394e890f245b2ad170ac568ee1c085562fde20a4443",
+        "rule": "same K21 norm-ratio rule on independent development states; no evaluation outcomes"
+      },
+      "files": {
+        "/home/lzx/cl_binding_stage2a/outputs/r0/dual_left_front_20261023_01/checkpoints/012000/model.safetensors": "15df8ed2839c281ba5d55b411b43a15177013b4d12b0e5cb98baefdcd60313f7",
+        "/home/lzx/cl_binding/.server/k25_order_restore_20261122_01/lf_right_train/001000.safetensors": "366cb4413a26e8a1df333a50ea6b6d50be182ccee01da0de88fb2b520cce8c32",
+        "/home/lzx/cl_binding_stage2a/outputs/r0/dual_left_front_20261023_01/checkpoints/012000/policy_preprocessor_step_5_normalizer_processor.safetensors": "eec8c7f8798160290f434ee12a184d8b9f83ff1ff004248c9c452978741bf573",
+        "/home/lzx/cl_binding_stage2a/outputs/r0/dual_left_front_20261023_01/checkpoints/012000/policy_postprocessor_step_0_unnormalizer_processor.safetensors": "f1afa1207439005a7c9df12915138d89f6e1601a2100b242671b97773cf727f5"
+      }
+    }
+  },
+  "geometry": {
+    "left": {
+      "site": "desk_caddy_1_left_contain_region",
+      "centre": [
+        -0.410197,
+        -0.28346499999999997,
+        0.95258
+      ],
+      "rotation": [
+        [
+          1.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          -1.0
+        ]
+      ],
+      "half_size": [
+        0.06196,
+        0.06216,
+        0.06046
+      ]
+    },
+    "front": {
+      "site": "desk_caddy_1_front_contain_region",
+      "centre": [
+        -0.372867,
+        -0.137315,
+        0.92754
+      ],
+      "rotation": [
+        [
+          0.9999999999999998,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.9999999999999998
+        ],
+        [
+          -0.0,
+          -0.9999999999999998,
+          0.0
+        ]
+      ],
+      "half_size": [
+        0.02775,
+        0.03595,
+        0.06216
+      ]
+    },
+    "right": {
+      "site": "desk_caddy_1_right_contain_region",
+      "centre": [
+        -0.410197,
+        0.005434999999999995,
+        0.95258
+      ],
+      "rotation": [
+        [
+          1.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          -1.0
+        ]
+      ],
+      "half_size": [
+        0.06196,
+        0.06216,
+        0.06046
+      ]
+    },
+    "back": {
+      "site": "desk_caddy_1_back_contain_region",
+      "centre": [
+        -0.437527,
+        -0.137315,
+        0.97258
+      ],
+      "rotation": [
+        [
+          1.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          -1.0
+        ]
+      ],
+      "half_size": [
+        0.02775,
+        0.06216,
+        0.06046
+      ]
+    }
+  },
+  "calibration_ids": [
+    800,
+    801,
+    802,
+    803,
+    804,
+    805,
+    806,
+    807,
+    808,
+    809,
+    810,
+    811,
+    812,
+    813,
+    814,
+    815,
+    816,
+    817,
+    818,
+    819,
+    820,
+    821,
+    822,
+    823,
+    824,
+    825,
+    826,
+    827,
+    828,
+    829,
+    830,
+    831,
+    832,
+    833,
+    834,
+    835,
+    836,
+    837,
+    838,
+    839,
+    840,
+    841,
+    842,
+    843,
+    844,
+    845,
+    846,
+    847,
+    848,
+    849
+  ],
+  "split": {
+    "train": [
+      800,
+      801,
+      802,
+      803,
+      804,
+      805,
+      806,
+      807,
+      808,
+      809,
+      810,
+      811,
+      812,
+      813,
+      814,
+      815,
+      816,
+      817,
+      818,
+      819,
+      820,
+      821,
+      822,
+      823,
+      824,
+      825,
+      826,
+      827,
+      828,
+      829
+    ],
+    "validation": [
+      830,
+      831,
+      832,
+      833,
+      834,
+      835,
+      836,
+      837,
+      838,
+      839
+    ],
+    "historical_test": [
+      840,
+      841,
+      842,
+      843,
+      844,
+      845,
+      846,
+      847,
+      848,
+      849
+    ]
+  },
+  "calibration_sources": [
+    "parent_left",
+    "parent_front",
+    "native_right"
+  ],
+  "boundaries": [
+    0,
+    40,
+    80,
+    120,
+    200
+  ],
+  "path_driver": "(init+source_index+boundary_index)%3, F_A/F_B/F_N",
+  "calibration_banks": 750,
+  "calibration_euler_inputs": 7500,
+  "full_fields": "All10 Euler steps, all50 positions, all32 channels; F_A/F_B/F_N/P_A/P_B/x/t",
+  "source_scope": "Historical 50 starts; parent old trajectories from K31, new F trajectory from K25-factorial50",
+  "formula": "T_mu(muF)+T_d(vF(real_q)-muF); T_mu affine32->32, T_d linear32->32, shared over50 positions",
+  "parameters": 2080,
+  "targets": "P_A/P_B for old canonical queries; unchanged F_N for new query",
+  "objective": "Old group and new group equally weighted for joint; old_only uses old group only; ridge on correction from identity",
+  "ridge_candidates": [
+    1e-06,
+    0.0001,
+    0.01,
+    1.0
+  ],
+  "new_task_weight": 1.0,
+  "selection": "Validation relativeL2^2 old, plus new for joint; first10 positions x7; historical_test never selects",
+  "padding": "Full32 correction; output channels fit independently; validation selection uses executed7, padding errors separate",
+  "arms": [
+    "native",
+    "fixed",
+    "old_only",
+    "joint"
+  ],
+  "goals": [
+    "left",
+    "front",
+    "right"
+  ],
+  "horizon": 400,
+  "intervention_steps": 150,
+  "planned_episodes": 240,
+  "pilot_ids": [
+    3200,
+    3201,
+    3202,
+    3203,
+    3204,
+    3205,
+    3206,
+    3207,
+    3208,
+    3209,
+    3210,
+    3211,
+    3212,
+    3213,
+    3214,
+    3215,
+    3216,
+    3217,
+    3218,
+    3219
+  ],
+  "stop_on_success": false,
+  "pilot_seed_rule": "reset202611300+candidate; noise2026113000+107*accepted_index",
+  "primary": [
+    "old_joint_G",
+    "new_E/G and paired loss versus native",
+    "all3_joint_E/G"
+  ],
+  "auxiliary": [
+    "per_goal_T/H",
+    "old/all jointT/H",
+    "new success retention/gains/losses"
+  ],
+  "screening_gate": {
+    "old_joint_G_min": 14,
+    "old_joint_G_gap_to_fixed_max": 2,
+    "new_G_losses_max": 2,
+    "new_E_losses_max": 2
+  },
+  "gate_note": "Sample engineering screen only; not statistical non-inferiority; no automatic larger experiment",
+  "frozen_backbone_and_action_expert": true,
+  "policy_training_steps": 0,
+  "paraphrases": false,
+  "programs": {
+    "k32.py": "87fef74e091b6d62dd8e240b6f10587183028f45bb1271a69c2c64957eed5d72",
+    "k32_math.py": "709823b26b7d28d25bcc33af5f7e3a8f44dde3307f9232bddc20f1807c07b6d8"
+  },
+  "runtime_dependencies": {
+    "/home/lzx/cl_binding/.server/k30_3_learning_decomposition_20261129_01/learning_decomposition.py": "9dac0614af40b2ab4305d633de8c544256366875e42f9c2976d0d868ec0f8f09",
+    "/home/lzx/cl_binding/.server/k30_2_mu_mechanism_20261129_01/mechanism_mu.py": "dbfefb50aa046e76e459713277f014d4b19c4d8fe46c361b9e101459f3c0b105",
+    "/home/lzx/cl_binding/.server/k25_factorial50_20261126_01/factorial50.py": "b6c28e2d7d10eb77ba7446e2be5413169ed1b4f8677786a0ea6ea993bd3b873f",
+    "/home/lzx/cl_binding/.server/k25_parallel4_20261124_01/parallel_four.py": "e75570890cdbe59ee6d240168402d1815774224269c03e98c4dd92215d38aef6",
+    "/home/lzx/cl_binding/.server/k25_parallel_20261123_01/parallel_reproduction.py": "c3428dfbaeb71b9a19b67ef762a15fcaf3851bf599470ab278e1c9993e621b9d",
+    "/home/lzx/cl_binding/.server/k25_order_restore_20261122_01/order_restore.py": "64c782401b2a6f61c85d2bcf35623d2853b8c20760daa82a453a171a6ddbc1d8"
+  },
+  "source_protocol_sha256": "5d60022971e3becfaa60cff7a6ec95e86be68dd8d543fe0c4892a52adf976b30",
+  "calibration_cases_sha256": "a67588fecc809a63a0ae8f3a2a0a3eaf0d46f348874c76ff4aa93216f0fecafc",
+  "pilot_cases_sha256": "448c2cc760bbe157e4ea952dbf3821396e0ad5fed62372b38f5fa8c23e4d08c6",
+  "historical_case_inventory_sha256": "a550a6b930b5c6c862c82eaab995178b4a472f4408064adf8111c3b19fd1c27f",
+  "deduplication_scope": "All available top-level .server/*/cases.json lists with sim signatures, plus within K32; not all possible historical states"
+}

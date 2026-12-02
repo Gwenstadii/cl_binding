@@ -1,0 +1,19 @@
+{
+  "profile": "F4-B24",
+  "init": 800,
+  "episodes": 36,
+  "new_episodes": 16,
+  "sha256": "1578be4e3c8ce4c4eb21623c8b7444770e21fc4b90c069f4bf62dada5c35509a",
+  "weights_unchanged": true,
+  "protocol_sha256": "d103ee8a37a7597a4975b4c8286efb2c6ee13ea392e5cf34d98644da65b4f0a0",
+  "gates": {
+    "archive_prefix_bitwise": [
+      "parallel150",
+      "whole150",
+      "native"
+    ],
+    "alpha1_native_identity": true,
+    "alpha1_whole_equals_mu": true,
+    "finite_full32": true
+  }
+}

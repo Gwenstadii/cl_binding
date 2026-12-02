@@ -1,0 +1,146 @@
+{
+  "method": "5000 paired initial-state bootstrap, fixed policies/maps; no training-seed uncertainty",
+  "comparisons": {
+    "fixed": {
+      "old_joint_G": {
+        "difference": 0.8,
+        "ci95": [
+          0.6,
+          0.95
+        ],
+        "gains": 16,
+        "losses": 0
+      },
+      "new_E": {
+        "difference": -0.5,
+        "ci95": [
+          -0.7,
+          -0.3
+        ],
+        "gains": 0,
+        "losses": 10
+      },
+      "new_G": {
+        "difference": -0.95,
+        "ci95": [
+          -1.0,
+          -0.85
+        ],
+        "gains": 0,
+        "losses": 19
+      },
+      "all3_E": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "all3_T": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "old_only": {
+      "old_joint_G": {
+        "difference": 0.55,
+        "ci95": [
+          0.35,
+          0.75
+        ],
+        "gains": 11,
+        "losses": 0
+      },
+      "new_E": {
+        "difference": -0.5,
+        "ci95": [
+          -0.7,
+          -0.3
+        ],
+        "gains": 0,
+        "losses": 10
+      },
+      "new_G": {
+        "difference": -0.95,
+        "ci95": [
+          -1.0,
+          -0.85
+        ],
+        "gains": 0,
+        "losses": 19
+      },
+      "all3_E": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "all3_T": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "joint": {
+      "old_joint_G": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "new_E": {
+        "difference": 0.3,
+        "ci95": [
+          0.05,
+          0.55
+        ],
+        "gains": 7,
+        "losses": 1
+      },
+      "new_G": {
+        "difference": 0.05,
+        "ci95": [
+          0.0,
+          0.15
+        ],
+        "gains": 1,
+        "losses": 0
+      },
+      "all3_E": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "all3_T": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "gains": 0,
+        "losses": 0
+      }
+    }
+  }
+}

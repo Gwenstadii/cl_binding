@@ -1,0 +1,4502 @@
+{
+  "lr_front_1000": {
+    "historical20": {
+      "native": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 17,
+            "final400_success": 12,
+            "hold45of50": 12,
+            "ever": 17,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 3,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 18,
+            "final400_success": 15,
+            "hold45of50": 15,
+            "ever": 17,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 3,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 3,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "mu150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 19,
+            "final400_success": 14,
+            "hold45of50": 14,
+            "ever": 20,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 19,
+            "final400_success": 9,
+            "hold45of50": 7,
+            "ever": 9,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 20,
+            "final400_success": 11,
+            "hold45of50": 11,
+            "ever": 11,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 18,
+            "final400_success": 6,
+            "hold45of50": 5,
+            "ever": 9
+          },
+          "all": {
+            "geometric_correct": 18,
+            "final400_success": 5,
+            "hold45of50": 4,
+            "ever": 6
+          }
+        }
+      },
+      "mu400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 19,
+            "final400_success": 13,
+            "hold45of50": 13,
+            "ever": 20,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 18,
+            "final400_success": 3,
+            "hold45of50": 2,
+            "ever": 3,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 20,
+            "final400_success": 5,
+            "hold45of50": 5,
+            "ever": 7,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 17,
+            "final400_success": 2,
+            "hold45of50": 1,
+            "ever": 3
+          },
+          "all": {
+            "geometric_correct": 17,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "scale150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 19,
+            "final400_success": 14,
+            "hold45of50": 14,
+            "ever": 19,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 7,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 1,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 18,
+            "final400_success": 15,
+            "hold45of50": 15,
+            "ever": 17,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 7,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 1
+          },
+          "all": {
+            "geometric_correct": 7,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 1
+          }
+        }
+      },
+      "scale400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 19,
+            "final400_success": 14,
+            "hold45of50": 14,
+            "ever": 19,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 7,
+            "final400_success": 3,
+            "hold45of50": 2,
+            "ever": 3,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 17,
+            "final400_success": 15,
+            "hold45of50": 15,
+            "ever": 16,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 7,
+            "final400_success": 2,
+            "hold45of50": 2,
+            "ever": 3
+          },
+          "all": {
+            "geometric_correct": 6,
+            "final400_success": 2,
+            "hold45of50": 2,
+            "ever": 3
+          }
+        }
+      },
+      "whole150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 20,
+            "final400_success": 18,
+            "hold45of50": 18,
+            "ever": 20,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 19,
+            "final400_success": 13,
+            "hold45of50": 13,
+            "ever": 13,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 19,
+            "final400_success": 7,
+            "hold45of50": 7,
+            "ever": 9,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 19,
+            "final400_success": 11,
+            "hold45of50": 11,
+            "ever": 13
+          },
+          "all": {
+            "geometric_correct": 19,
+            "final400_success": 5,
+            "hold45of50": 5,
+            "ever": 7
+          }
+        }
+      },
+      "whole400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 20,
+            "final400_success": 18,
+            "hold45of50": 18,
+            "ever": 20,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 19,
+            "final400_success": 9,
+            "hold45of50": 9,
+            "ever": 9,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 19,
+            "final400_success": 5,
+            "hold45of50": 4,
+            "ever": 6,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 19,
+            "final400_success": 7,
+            "hold45of50": 7,
+            "ever": 9
+          },
+          "all": {
+            "geometric_correct": 19,
+            "final400_success": 2,
+            "hold45of50": 1,
+            "ever": 3
+          }
+        }
+      },
+      "parallel150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 20,
+            "final400_success": 16,
+            "hold45of50": 16,
+            "ever": 20,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 19,
+            "final400_success": 14,
+            "hold45of50": 14,
+            "ever": 14,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 20,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 4,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 19,
+            "final400_success": 10,
+            "hold45of50": 10,
+            "ever": 14
+          },
+          "all": {
+            "geometric_correct": 19,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 2
+          }
+        }
+      },
+      "parallel400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 20,
+            "final400_success": 18,
+            "hold45of50": 18,
+            "ever": 20,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 19,
+            "final400_success": 6,
+            "hold45of50": 6,
+            "ever": 6,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 20,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 1,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 19,
+            "final400_success": 5,
+            "hold45of50": 5,
+            "ever": 6
+          },
+          "all": {
+            "geometric_correct": 19,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      }
+    },
+    "added30": {
+      "native": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 18,
+            "final400_success": 9,
+            "hold45of50": 9,
+            "ever": 18,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 8,
+            "final400_success": 2,
+            "hold45of50": 0,
+            "ever": 2,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 21,
+            "final400_success": 17,
+            "hold45of50": 17,
+            "ever": 20,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 4,
+            "final400_success": 1,
+            "hold45of50": 0,
+            "ever": 2
+          },
+          "all": {
+            "geometric_correct": 3,
+            "final400_success": 1,
+            "hold45of50": 0,
+            "ever": 2
+          }
+        }
+      },
+      "mu150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 29,
+            "final400_success": 22,
+            "hold45of50": 22,
+            "ever": 29,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 24,
+            "final400_success": 6,
+            "hold45of50": 5,
+            "ever": 7,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 30,
+            "final400_success": 10,
+            "hold45of50": 10,
+            "ever": 14,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 23,
+            "final400_success": 4,
+            "hold45of50": 4,
+            "ever": 7
+          },
+          "all": {
+            "geometric_correct": 23,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 3
+          }
+        }
+      },
+      "mu400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 29,
+            "final400_success": 25,
+            "hold45of50": 25,
+            "ever": 29,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 23,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 1,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 30,
+            "final400_success": 5,
+            "hold45of50": 5,
+            "ever": 7,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 22,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 1
+          },
+          "all": {
+            "geometric_correct": 22,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "scale150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 19,
+            "final400_success": 14,
+            "hold45of50": 14,
+            "ever": 19,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 12,
+            "final400_success": 4,
+            "hold45of50": 3,
+            "ever": 4,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 21,
+            "final400_success": 12,
+            "hold45of50": 12,
+            "ever": 18,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 8,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 2
+          },
+          "all": {
+            "geometric_correct": 7,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 1
+          }
+        }
+      },
+      "scale400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 20,
+            "final400_success": 13,
+            "hold45of50": 13,
+            "ever": 20,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 12,
+            "final400_success": 6,
+            "hold45of50": 6,
+            "ever": 6,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 21,
+            "final400_success": 12,
+            "hold45of50": 12,
+            "ever": 18,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 9,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 5
+          },
+          "all": {
+            "geometric_correct": 8,
+            "final400_success": 2,
+            "hold45of50": 2,
+            "ever": 3
+          }
+        }
+      },
+      "whole150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 30,
+            "final400_success": 27,
+            "hold45of50": 27,
+            "ever": 30,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 29,
+            "final400_success": 16,
+            "hold45of50": 16,
+            "ever": 17,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 30,
+            "final400_success": 13,
+            "hold45of50": 13,
+            "ever": 14,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 29,
+            "final400_success": 14,
+            "hold45of50": 14,
+            "ever": 17
+          },
+          "all": {
+            "geometric_correct": 29,
+            "final400_success": 8,
+            "hold45of50": 8,
+            "ever": 8
+          }
+        }
+      },
+      "whole400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 30,
+            "final400_success": 27,
+            "hold45of50": 27,
+            "ever": 30,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 29,
+            "final400_success": 8,
+            "hold45of50": 7,
+            "ever": 9,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 30,
+            "final400_success": 2,
+            "hold45of50": 2,
+            "ever": 7,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 29,
+            "final400_success": 6,
+            "hold45of50": 6,
+            "ever": 9
+          },
+          "all": {
+            "geometric_correct": 29,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 1
+          }
+        }
+      },
+      "parallel150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 30,
+            "final400_success": 23,
+            "hold45of50": 23,
+            "ever": 30,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 28,
+            "final400_success": 20,
+            "hold45of50": 20,
+            "ever": 20,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 28,
+            "final400_success": 4,
+            "hold45of50": 4,
+            "ever": 5,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 28,
+            "final400_success": 14,
+            "hold45of50": 14,
+            "ever": 20
+          },
+          "all": {
+            "geometric_correct": 26,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 1
+          }
+        }
+      },
+      "parallel400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 30,
+            "final400_success": 25,
+            "hold45of50": 25,
+            "ever": 30,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 28,
+            "final400_success": 15,
+            "hold45of50": 15,
+            "ever": 16,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 28,
+            "final400_success": 4,
+            "hold45of50": 4,
+            "ever": 7,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 28,
+            "final400_success": 12,
+            "hold45of50": 12,
+            "ever": 16
+          },
+          "all": {
+            "geometric_correct": 26,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 3
+          }
+        }
+      }
+    }
+  },
+  "lf_right_1000": {
+    "historical20": {
+      "native": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 17,
+            "final400_success": 13,
+            "hold45of50": 12,
+            "ever": 14,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "mu150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 18,
+            "final400_success": 17,
+            "hold45of50": 17,
+            "ever": 18,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 18,
+            "final400_success": 9,
+            "hold45of50": 9,
+            "ever": 10,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 16,
+            "final400_success": 8,
+            "hold45of50": 8,
+            "ever": 10
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "mu400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 18,
+            "final400_success": 17,
+            "hold45of50": 17,
+            "ever": 18,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 18,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 3,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 16,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 3
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "scale150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 18,
+            "final400_success": 13,
+            "hold45of50": 13,
+            "ever": 13,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "scale400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 18,
+            "final400_success": 14,
+            "hold45of50": 14,
+            "ever": 14,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "whole150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 17,
+            "final400_success": 15,
+            "hold45of50": 15,
+            "ever": 17,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 19,
+            "final400_success": 10,
+            "hold45of50": 9,
+            "ever": 11,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 16,
+            "final400_success": 9,
+            "hold45of50": 8,
+            "ever": 10
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "whole400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 17,
+            "final400_success": 15,
+            "hold45of50": 15,
+            "ever": 17,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 19,
+            "final400_success": 5,
+            "hold45of50": 5,
+            "ever": 6,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 16,
+            "final400_success": 5,
+            "hold45of50": 5,
+            "ever": 6
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "parallel150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 18,
+            "final400_success": 15,
+            "hold45of50": 15,
+            "ever": 18,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 18,
+            "final400_success": 10,
+            "hold45of50": 9,
+            "ever": 12,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 16,
+            "final400_success": 9,
+            "hold45of50": 8,
+            "ever": 11
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "parallel400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 18,
+            "final400_success": 14,
+            "hold45of50": 14,
+            "ever": 18,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 17,
+            "final400_success": 4,
+            "hold45of50": 4,
+            "ever": 4,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 15,
+            "final400_success": 4,
+            "hold45of50": 4,
+            "ever": 4
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      }
+    },
+    "added30": {
+      "native": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 26,
+            "final400_success": 18,
+            "hold45of50": 17,
+            "ever": 18,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "mu150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 28,
+            "final400_success": 25,
+            "hold45of50": 25,
+            "ever": 28,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 25,
+            "final400_success": 7,
+            "hold45of50": 7,
+            "ever": 11,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 23,
+            "final400_success": 7,
+            "hold45of50": 7,
+            "ever": 11
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "mu400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 28,
+            "final400_success": 25,
+            "hold45of50": 25,
+            "ever": 28,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 23,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 1,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 22,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 1
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "scale150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 27,
+            "final400_success": 18,
+            "hold45of50": 18,
+            "ever": 18,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "scale400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 27,
+            "final400_success": 18,
+            "hold45of50": 18,
+            "ever": 18,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "whole150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 28,
+            "final400_success": 27,
+            "hold45of50": 27,
+            "ever": 28,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 25,
+            "final400_success": 13,
+            "hold45of50": 13,
+            "ever": 15,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 24,
+            "final400_success": 13,
+            "hold45of50": 13,
+            "ever": 15
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "whole400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 28,
+            "final400_success": 28,
+            "hold45of50": 28,
+            "ever": 28,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 24,
+            "final400_success": 7,
+            "hold45of50": 7,
+            "ever": 7,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 24,
+            "final400_success": 7,
+            "hold45of50": 7,
+            "ever": 7
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "parallel150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 27,
+            "final400_success": 24,
+            "hold45of50": 24,
+            "ever": 27,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 26,
+            "final400_success": 15,
+            "hold45of50": 15,
+            "ever": 18,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 23,
+            "final400_success": 13,
+            "hold45of50": 13,
+            "ever": 16
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "parallel400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 27,
+            "final400_success": 25,
+            "hold45of50": 25,
+            "ever": 27,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 25,
+            "final400_success": 9,
+            "hold45of50": 9,
+            "ever": 10,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 22,
+            "final400_success": 7,
+            "hold45of50": 7,
+            "ever": 8
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      }
+    }
+  },
+  "lr_front_12000": {
+    "historical20": {
+      "native": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 1,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 4,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 17,
+            "final400_success": 14,
+            "hold45of50": 14,
+            "ever": 16,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "mu150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 11,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 15,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 2,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 19,
+            "final400_success": 5,
+            "hold45of50": 5,
+            "ever": 9,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "mu400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 11,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 15,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 2,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 19,
+            "final400_success": 6,
+            "hold45of50": 6,
+            "ever": 8,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "scale150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 10,
+            "final400_success": 4,
+            "hold45of50": 4,
+            "ever": 11,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 15,
+            "final400_success": 13,
+            "hold45of50": 13,
+            "ever": 15,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "scale400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 11,
+            "final400_success": 4,
+            "hold45of50": 4,
+            "ever": 11,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 15,
+            "final400_success": 13,
+            "hold45of50": 13,
+            "ever": 15,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "whole150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 20,
+            "final400_success": 18,
+            "hold45of50": 18,
+            "ever": 20,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 18,
+            "final400_success": 14,
+            "hold45of50": 14,
+            "ever": 15,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 19,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 4,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 18,
+            "final400_success": 13,
+            "hold45of50": 13,
+            "ever": 15
+          },
+          "all": {
+            "geometric_correct": 18,
+            "final400_success": 2,
+            "hold45of50": 2,
+            "ever": 2
+          }
+        }
+      },
+      "whole400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 20,
+            "final400_success": 19,
+            "hold45of50": 19,
+            "ever": 20,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 18,
+            "final400_success": 13,
+            "hold45of50": 13,
+            "ever": 13,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 19,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 4,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 18,
+            "final400_success": 12,
+            "hold45of50": 12,
+            "ever": 13
+          },
+          "all": {
+            "geometric_correct": 18,
+            "final400_success": 2,
+            "hold45of50": 2,
+            "ever": 3
+          }
+        }
+      },
+      "parallel150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 20,
+            "final400_success": 17,
+            "hold45of50": 17,
+            "ever": 20,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 19,
+            "final400_success": 15,
+            "hold45of50": 15,
+            "ever": 17,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 17,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 1,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 19,
+            "final400_success": 13,
+            "hold45of50": 13,
+            "ever": 17
+          },
+          "all": {
+            "geometric_correct": 17,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 1
+          }
+        }
+      },
+      "parallel400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 20,
+            "final400_success": 19,
+            "hold45of50": 19,
+            "ever": 20,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 19,
+            "final400_success": 17,
+            "hold45of50": 17,
+            "ever": 17,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 17,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 1,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 19,
+            "final400_success": 16,
+            "hold45of50": 16,
+            "ever": 17
+          },
+          "all": {
+            "geometric_correct": 17,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 1
+          }
+        }
+      }
+    },
+    "added30": {
+      "native": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 2,
+            "final400_success": 8,
+            "hold45of50": 8,
+            "ever": 10,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 28,
+            "final400_success": 20,
+            "hold45of50": 20,
+            "ever": 24,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "mu150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 19,
+            "final400_success": 4,
+            "hold45of50": 3,
+            "ever": 23,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 3,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 30,
+            "final400_success": 10,
+            "hold45of50": 10,
+            "ever": 12,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "mu400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 19,
+            "final400_success": 7,
+            "hold45of50": 7,
+            "ever": 22,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 1,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 30,
+            "final400_success": 6,
+            "hold45of50": 6,
+            "ever": 8,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "scale150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 8,
+            "final400_success": 5,
+            "hold45of50": 4,
+            "ever": 11,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 28,
+            "final400_success": 20,
+            "hold45of50": 20,
+            "ever": 26,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "scale400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 9,
+            "final400_success": 6,
+            "hold45of50": 6,
+            "ever": 12,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 27,
+            "final400_success": 20,
+            "hold45of50": 20,
+            "ever": 26,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "whole150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 30,
+            "final400_success": 27,
+            "hold45of50": 27,
+            "ever": 30,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 28,
+            "final400_success": 22,
+            "hold45of50": 22,
+            "ever": 23,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 30,
+            "final400_success": 2,
+            "hold45of50": 2,
+            "ever": 6,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 28,
+            "final400_success": 20,
+            "hold45of50": 20,
+            "ever": 23
+          },
+          "all": {
+            "geometric_correct": 28,
+            "final400_success": 2,
+            "hold45of50": 2,
+            "ever": 5
+          }
+        }
+      },
+      "whole400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 30,
+            "final400_success": 27,
+            "hold45of50": 27,
+            "ever": 30,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 29,
+            "final400_success": 23,
+            "hold45of50": 23,
+            "ever": 25,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 30,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 8,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 29,
+            "final400_success": 21,
+            "hold45of50": 21,
+            "ever": 25
+          },
+          "all": {
+            "geometric_correct": 29,
+            "final400_success": 2,
+            "hold45of50": 2,
+            "ever": 6
+          }
+        }
+      },
+      "parallel150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 30,
+            "final400_success": 28,
+            "hold45of50": 28,
+            "ever": 30,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 28,
+            "final400_success": 18,
+            "hold45of50": 18,
+            "ever": 22,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 28,
+            "final400_success": 2,
+            "hold45of50": 2,
+            "ever": 3,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 28,
+            "final400_success": 16,
+            "hold45of50": 16,
+            "ever": 22
+          },
+          "all": {
+            "geometric_correct": 27,
+            "final400_success": 2,
+            "hold45of50": 2,
+            "ever": 2
+          }
+        }
+      },
+      "parallel400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 30,
+            "final400_success": 29,
+            "hold45of50": 29,
+            "ever": 30,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 28,
+            "final400_success": 22,
+            "hold45of50": 22,
+            "ever": 24,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 28,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 5,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 28,
+            "final400_success": 21,
+            "hold45of50": 21,
+            "ever": 24
+          },
+          "all": {
+            "geometric_correct": 27,
+            "final400_success": 2,
+            "hold45of50": 2,
+            "ever": 4
+          }
+        }
+      }
+    }
+  },
+  "lf_right_12000": {
+    "historical20": {
+      "native": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 18,
+            "final400_success": 13,
+            "hold45of50": 13,
+            "ever": 13,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "mu150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 18,
+            "final400_success": 6,
+            "hold45of50": 6,
+            "ever": 18,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 6,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 1,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 6,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 1
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "mu400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 18,
+            "final400_success": 6,
+            "hold45of50": 5,
+            "ever": 18,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 6,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 6,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "scale150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 19,
+            "final400_success": 11,
+            "hold45of50": 11,
+            "ever": 12,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "scale400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 19,
+            "final400_success": 12,
+            "hold45of50": 12,
+            "ever": 12,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "whole150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 17,
+            "final400_success": 17,
+            "hold45of50": 17,
+            "ever": 17,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 13,
+            "final400_success": 7,
+            "hold45of50": 7,
+            "ever": 9,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 11,
+            "final400_success": 7,
+            "hold45of50": 7,
+            "ever": 8
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "whole400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 17,
+            "final400_success": 16,
+            "hold45of50": 16,
+            "ever": 17,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 13,
+            "final400_success": 7,
+            "hold45of50": 7,
+            "ever": 10,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 11,
+            "final400_success": 7,
+            "hold45of50": 7,
+            "ever": 9
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "parallel150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 17,
+            "final400_success": 15,
+            "hold45of50": 15,
+            "ever": 17,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 16,
+            "final400_success": 5,
+            "hold45of50": 5,
+            "ever": 6,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 13,
+            "final400_success": 4,
+            "hold45of50": 4,
+            "ever": 5
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "parallel400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 17,
+            "final400_success": 15,
+            "hold45of50": 15,
+            "ever": 17,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 15,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 3,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 12,
+            "final400_success": 2,
+            "hold45of50": 2,
+            "ever": 2
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      }
+    },
+    "added30": {
+      "native": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 27,
+            "final400_success": 17,
+            "hold45of50": 17,
+            "ever": 17,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "mu150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 28,
+            "final400_success": 16,
+            "hold45of50": 16,
+            "ever": 28,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 5,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 5,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "mu400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 28,
+            "final400_success": 15,
+            "hold45of50": 15,
+            "ever": 28,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 5,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 5,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "scale150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 28,
+            "final400_success": 14,
+            "hold45of50": 14,
+            "ever": 15,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "scale400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 28,
+            "final400_success": 12,
+            "hold45of50": 12,
+            "ever": 13,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "whole150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 24,
+            "final400_success": 23,
+            "hold45of50": 23,
+            "ever": 24,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 22,
+            "final400_success": 11,
+            "hold45of50": 11,
+            "ever": 14,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 17,
+            "final400_success": 8,
+            "hold45of50": 8,
+            "ever": 11
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "whole400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 24,
+            "final400_success": 22,
+            "hold45of50": 22,
+            "ever": 24,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 23,
+            "final400_success": 10,
+            "hold45of50": 10,
+            "ever": 11,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 18,
+            "final400_success": 7,
+            "hold45of50": 7,
+            "ever": 8
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "parallel150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 29,
+            "final400_success": 27,
+            "hold45of50": 27,
+            "ever": 29,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 23,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 5,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 22,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 5
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "parallel400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 29,
+            "final400_success": 26,
+            "hold45of50": 26,
+            "ever": 29,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 23,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 4,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 22,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 4
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      }
+    }
+  },
+  "back3000": {
+    "historical20": {
+      "native": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 17,
+            "final400_success": 10,
+            "hold45of50": 10,
+            "ever": 18,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 17,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 16,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "mu150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 20,
+            "final400_success": 11,
+            "hold45of50": 11,
+            "ever": 20,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 20,
+            "final400_success": 13,
+            "hold45of50": 13,
+            "ever": 15,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 16,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 1,
+            "n": 20
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 3,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 16,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 1
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "mu400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 20,
+            "final400_success": 12,
+            "hold45of50": 12,
+            "ever": 20,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 20,
+            "final400_success": 11,
+            "hold45of50": 11,
+            "ever": 15,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 17,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 1,
+            "n": 20
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 2,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 17,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 1
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "scale150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 18,
+            "final400_success": 12,
+            "hold45of50": 12,
+            "ever": 17,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 16,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 7,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 2,
+            "hold45of50": 2,
+            "ever": 16,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 6,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "scale400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 18,
+            "final400_success": 12,
+            "hold45of50": 12,
+            "ever": 18,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 16,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 7,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 2,
+            "hold45of50": 2,
+            "ever": 16,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 6,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "whole150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 20,
+            "final400_success": 11,
+            "hold45of50": 11,
+            "ever": 20,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 15,
+            "final400_success": 8,
+            "hold45of50": 8,
+            "ever": 14,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 20,
+            "final400_success": 15,
+            "hold45of50": 15,
+            "ever": 15,
+            "n": 20
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 3,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 15,
+            "final400_success": 2,
+            "hold45of50": 2,
+            "ever": 10
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 2
+          }
+        }
+      },
+      "whole400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 20,
+            "final400_success": 12,
+            "hold45of50": 12,
+            "ever": 20,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 15,
+            "final400_success": 7,
+            "hold45of50": 7,
+            "ever": 14,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 20,
+            "final400_success": 17,
+            "hold45of50": 17,
+            "ever": 17,
+            "n": 20
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 3,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 15,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 12
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 3
+          }
+        }
+      },
+      "parallel150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 20,
+            "final400_success": 16,
+            "hold45of50": 16,
+            "ever": 20,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 19,
+            "final400_success": 14,
+            "hold45of50": 14,
+            "ever": 14,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 19,
+            "final400_success": 11,
+            "hold45of50": 11,
+            "ever": 11,
+            "n": 20
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 4,
+            "hold45of50": 4,
+            "ever": 8,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 18,
+            "final400_success": 6,
+            "hold45of50": 6,
+            "ever": 8
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 2,
+            "hold45of50": 2,
+            "ever": 3
+          }
+        }
+      },
+      "parallel400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 20,
+            "final400_success": 16,
+            "hold45of50": 16,
+            "ever": 20,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 19,
+            "final400_success": 13,
+            "hold45of50": 13,
+            "ever": 16,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 20,
+            "final400_success": 11,
+            "hold45of50": 11,
+            "ever": 11,
+            "n": 20
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 1,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 19,
+            "final400_success": 5,
+            "hold45of50": 5,
+            "ever": 9
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      }
+    },
+    "added30": {
+      "native": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 25,
+            "final400_success": 19,
+            "hold45of50": 18,
+            "ever": 27,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 28,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 7,
+            "hold45of50": 7,
+            "ever": 24,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "mu150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 30,
+            "final400_success": 23,
+            "hold45of50": 23,
+            "ever": 30,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 30,
+            "final400_success": 12,
+            "hold45of50": 12,
+            "ever": 15,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 19,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 3,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 19,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "mu400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 30,
+            "final400_success": 22,
+            "hold45of50": 22,
+            "ever": 30,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 30,
+            "final400_success": 11,
+            "hold45of50": 11,
+            "ever": 14,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 22,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 2,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 22,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "scale150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 27,
+            "final400_success": 24,
+            "hold45of50": 24,
+            "ever": 27,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 27,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 3,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 13,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 24,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 11,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "scale400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 27,
+            "final400_success": 23,
+            "hold45of50": 23,
+            "ever": 27,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 27,
+            "final400_success": 2,
+            "hold45of50": 2,
+            "ever": 3,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 13,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 4,
+            "hold45of50": 4,
+            "ever": 24,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 11,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "whole150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 30,
+            "final400_success": 24,
+            "hold45of50": 24,
+            "ever": 30,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 20,
+            "final400_success": 8,
+            "hold45of50": 8,
+            "ever": 13,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 30,
+            "final400_success": 19,
+            "hold45of50": 19,
+            "ever": 19,
+            "n": 30
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 4,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 20,
+            "final400_success": 7,
+            "hold45of50": 7,
+            "ever": 9
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 2
+          }
+        }
+      },
+      "whole400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 30,
+            "final400_success": 24,
+            "hold45of50": 24,
+            "ever": 30,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 18,
+            "final400_success": 6,
+            "hold45of50": 6,
+            "ever": 10,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 30,
+            "final400_success": 19,
+            "hold45of50": 19,
+            "ever": 19,
+            "n": 30
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 2,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 18,
+            "final400_success": 4,
+            "hold45of50": 4,
+            "ever": 7
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 1
+          }
+        }
+      },
+      "parallel150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 30,
+            "final400_success": 24,
+            "hold45of50": 24,
+            "ever": 30,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 30,
+            "final400_success": 15,
+            "hold45of50": 15,
+            "ever": 20,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 29,
+            "final400_success": 12,
+            "hold45of50": 12,
+            "ever": 12,
+            "n": 30
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 4,
+            "hold45of50": 4,
+            "ever": 9,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 29,
+            "final400_success": 5,
+            "hold45of50": 5,
+            "ever": 8
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 2
+          }
+        }
+      },
+      "parallel400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 30,
+            "final400_success": 23,
+            "hold45of50": 23,
+            "ever": 30,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 30,
+            "final400_success": 19,
+            "hold45of50": 19,
+            "ever": 24,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 29,
+            "final400_success": 14,
+            "hold45of50": 14,
+            "ever": 14,
+            "n": 30
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 3,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 29,
+            "final400_success": 7,
+            "hold45of50": 7,
+            "ever": 11
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 1
+          }
+        }
+      }
+    }
+  },
+  "F4-B24": {
+    "historical20": {
+      "native": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 20,
+            "final400_success": 12,
+            "hold45of50": 12,
+            "ever": 17,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 20,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 20,
+            "final400_success": 8,
+            "hold45of50": 8,
+            "ever": 8,
+            "n": 20
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 4,
+            "hold45of50": 4,
+            "ever": 19,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 20,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "mu150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 18,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 18,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 4,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 3,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 20,
+            "final400_success": 14,
+            "hold45of50": 14,
+            "ever": 14,
+            "n": 20
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 4,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 2
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "mu400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 18,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 18,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 2,
+            "final400_success": 2,
+            "hold45of50": 2,
+            "ever": 2,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 20,
+            "final400_success": 13,
+            "hold45of50": 13,
+            "ever": 15,
+            "n": 20
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 2,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 1
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "scale150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 20,
+            "final400_success": 17,
+            "hold45of50": 17,
+            "ever": 20,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 19,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 17,
+            "final400_success": 2,
+            "hold45of50": 2,
+            "ever": 2,
+            "n": 20
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 18,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 16,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "scale400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 20,
+            "final400_success": 14,
+            "hold45of50": 14,
+            "ever": 20,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 19,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 17,
+            "final400_success": 2,
+            "hold45of50": 2,
+            "ever": 2,
+            "n": 20
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 3,
+            "hold45of50": 2,
+            "ever": 18,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 16,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "whole150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 20,
+            "final400_success": 11,
+            "hold45of50": 11,
+            "ever": 20,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 15,
+            "final400_success": 8,
+            "hold45of50": 8,
+            "ever": 11,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 20,
+            "final400_success": 15,
+            "hold45of50": 15,
+            "ever": 15,
+            "n": 20
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 15,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 9
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "whole400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 20,
+            "final400_success": 9,
+            "hold45of50": 9,
+            "ever": 20,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 11,
+            "final400_success": 5,
+            "hold45of50": 5,
+            "ever": 8,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 20,
+            "final400_success": 16,
+            "hold45of50": 16,
+            "ever": 17,
+            "n": 20
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 11,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 6
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "parallel150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 20,
+            "final400_success": 18,
+            "hold45of50": 18,
+            "ever": 20,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 18,
+            "final400_success": 15,
+            "hold45of50": 15,
+            "ever": 15,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 20,
+            "final400_success": 15,
+            "hold45of50": 14,
+            "ever": 16,
+            "n": 20
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 10,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 18,
+            "final400_success": 12,
+            "hold45of50": 12,
+            "ever": 13
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 2,
+            "hold45of50": 2,
+            "ever": 8
+          }
+        }
+      },
+      "parallel400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 20,
+            "final400_success": 17,
+            "hold45of50": 17,
+            "ever": 20,
+            "n": 20
+          },
+          "front": {
+            "geometric_correct": 19,
+            "final400_success": 13,
+            "hold45of50": 13,
+            "ever": 15,
+            "n": 20
+          },
+          "right": {
+            "geometric_correct": 20,
+            "final400_success": 13,
+            "hold45of50": 13,
+            "ever": 13,
+            "n": 20
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 1,
+            "n": 20
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 19,
+            "final400_success": 8,
+            "hold45of50": 8,
+            "ever": 10
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 1
+          }
+        }
+      }
+    },
+    "added30": {
+      "native": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 29,
+            "final400_success": 17,
+            "hold45of50": 17,
+            "ever": 23,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 29,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 2,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 29,
+            "final400_success": 11,
+            "hold45of50": 11,
+            "ever": 11,
+            "n": 30
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 5,
+            "hold45of50": 5,
+            "ever": 28,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 27,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 2
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 2
+          }
+        }
+      },
+      "mu150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 26,
+            "final400_success": 9,
+            "hold45of50": 9,
+            "ever": 26,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 4,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 2,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 30,
+            "final400_success": 19,
+            "hold45of50": 19,
+            "ever": 21,
+            "n": 30
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 1,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 4,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 2
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "mu400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 26,
+            "final400_success": 9,
+            "hold45of50": 9,
+            "ever": 26,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 1,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 1,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 30,
+            "final400_success": 21,
+            "hold45of50": 21,
+            "ever": 22,
+            "n": 30
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 1,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 1
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "scale150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 29,
+            "final400_success": 17,
+            "hold45of50": 17,
+            "ever": 24,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 29,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 22,
+            "final400_success": 5,
+            "hold45of50": 5,
+            "ever": 5,
+            "n": 30
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 5,
+            "hold45of50": 5,
+            "ever": 26,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 22,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "scale400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 29,
+            "final400_success": 18,
+            "hold45of50": 18,
+            "ever": 24,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 29,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 23,
+            "final400_success": 5,
+            "hold45of50": 5,
+            "ever": 5,
+            "n": 30
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 4,
+            "hold45of50": 3,
+            "ever": 26,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 23,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "whole150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 30,
+            "final400_success": 24,
+            "hold45of50": 24,
+            "ever": 30,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 16,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 7,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 30,
+            "final400_success": 18,
+            "hold45of50": 18,
+            "ever": 19,
+            "n": 30
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 1,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 16,
+            "final400_success": 2,
+            "hold45of50": 2,
+            "ever": 6
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 1
+          }
+        }
+      },
+      "whole400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 30,
+            "final400_success": 20,
+            "hold45of50": 20,
+            "ever": 30,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 8,
+            "final400_success": 2,
+            "hold45of50": 2,
+            "ever": 6,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 30,
+            "final400_success": 21,
+            "hold45of50": 21,
+            "ever": 22,
+            "n": 30
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 8,
+            "final400_success": 1,
+            "hold45of50": 1,
+            "ever": 6
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      },
+      "parallel150": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 30,
+            "final400_success": 26,
+            "hold45of50": 26,
+            "ever": 30,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 23,
+            "final400_success": 13,
+            "hold45of50": 13,
+            "ever": 20,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 30,
+            "final400_success": 18,
+            "hold45of50": 18,
+            "ever": 19,
+            "n": 30
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 5,
+            "hold45of50": 5,
+            "ever": 12,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 23,
+            "final400_success": 6,
+            "hold45of50": 6,
+            "ever": 13
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 3,
+            "hold45of50": 3,
+            "ever": 7
+          }
+        }
+      },
+      "parallel400": {
+        "per_goal": {
+          "left": {
+            "geometric_correct": 30,
+            "final400_success": 26,
+            "hold45of50": 26,
+            "ever": 30,
+            "n": 30
+          },
+          "front": {
+            "geometric_correct": 24,
+            "final400_success": 15,
+            "hold45of50": 15,
+            "ever": 21,
+            "n": 30
+          },
+          "right": {
+            "geometric_correct": 30,
+            "final400_success": 13,
+            "hold45of50": 13,
+            "ever": 16,
+            "n": 30
+          },
+          "back": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 1,
+            "n": 30
+          }
+        },
+        "joint": {
+          "old": {
+            "geometric_correct": 24,
+            "final400_success": 6,
+            "hold45of50": 6,
+            "ever": 11
+          },
+          "all": {
+            "geometric_correct": 0,
+            "final400_success": 0,
+            "hold45of50": 0,
+            "ever": 0
+          }
+        }
+      }
+    }
+  }
+}

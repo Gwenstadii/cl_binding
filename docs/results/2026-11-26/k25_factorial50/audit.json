@@ -1,0 +1,18 @@
+{
+  "audited_utc": "2026-11-29T04:14:46.129656+00:00",
+  "episodes": 9000,
+  "complete_cases": 300,
+  "workers": 60,
+  "counts": {
+    "new_online_complete400": 7800,
+    "reused_complete400": 1200
+  },
+  "window_prefix_pairs": 4000,
+  "action_blocks_verified": 360000,
+  "all_summary_counts_recomputed": true,
+  "all_condition_goal_n": 50,
+  "geometry_recomputed": true,
+  "reset_signatures_verified": true,
+  "no_failures": true,
+  "raw_trace_bytes": 429314371
+}

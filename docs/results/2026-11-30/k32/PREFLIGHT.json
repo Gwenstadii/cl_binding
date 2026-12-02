@@ -1,0 +1,25 @@
+{
+  "checked_utc": "2026-11-30T05:27:32.747746+00:00",
+  "checks": [
+    {
+      "goal": "left",
+      "native_exact": true,
+      "fixed_exact": true,
+      "learned_parent_queries": 0
+    },
+    {
+      "goal": "front",
+      "native_exact": true,
+      "fixed_exact": true,
+      "learned_parent_queries": 0
+    },
+    {
+      "goal": "right",
+      "native_exact": true,
+      "fixed_exact": true,
+      "learned_parent_queries": 0
+    }
+  ],
+  "weights_unchanged": true,
+  "protocol_sha256": "b7253669a83a25f61c3ada219c103f99161ab4706057b0fc8a0b886170ce1c45"
+}

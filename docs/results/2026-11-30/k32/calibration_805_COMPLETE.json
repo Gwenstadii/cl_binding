@@ -1,0 +1,136 @@
+{
+  "init": 805,
+  "banks": [
+    {
+      "key": "b00",
+      "source": "parent_left",
+      "boundary": 0,
+      "driver": "B",
+      "signature": "325247fd219b50482830e2bdb1c9c9edd4ed9d80d19111a25e81ebca5a26e73a",
+      "native_path_exact": true
+    },
+    {
+      "key": "b01",
+      "source": "parent_left",
+      "boundary": 40,
+      "driver": "N",
+      "signature": "1727a4da78ec461ac8f1cfd1e49eccab355486d54898034e225fc34c9fbab797",
+      "native_path_exact": true
+    },
+    {
+      "key": "b02",
+      "source": "parent_left",
+      "boundary": 80,
+      "driver": "A",
+      "signature": "7113db9fab79290f5c8f401cedd0211fdef5d662efd51a8cbf30ead91e3657cb",
+      "native_path_exact": true
+    },
+    {
+      "key": "b03",
+      "source": "parent_left",
+      "boundary": 120,
+      "driver": "B",
+      "signature": "8c0290df169893282a57bf85d6be7327eca1e754a3fbafdd891b07edfb5c6551",
+      "native_path_exact": true
+    },
+    {
+      "key": "b04",
+      "source": "parent_left",
+      "boundary": 200,
+      "driver": "N",
+      "signature": "ecb2afba6a4695423941d6840a49c1996d6a0b113297f86915e3dbf7af70accb",
+      "native_path_exact": true
+    },
+    {
+      "key": "b05",
+      "source": "parent_front",
+      "boundary": 0,
+      "driver": "N",
+      "signature": "325247fd219b50482830e2bdb1c9c9edd4ed9d80d19111a25e81ebca5a26e73a",
+      "native_path_exact": true
+    },
+    {
+      "key": "b06",
+      "source": "parent_front",
+      "boundary": 40,
+      "driver": "A",
+      "signature": "b1060fe4052191b5ba866cc613383b564516fe1a3135a516725951a66412f04d",
+      "native_path_exact": true
+    },
+    {
+      "key": "b07",
+      "source": "parent_front",
+      "boundary": 80,
+      "driver": "B",
+      "signature": "98603284c5a59b22fff9bc10d6a328054d06f88b138b3a1d990b5b16b033983f",
+      "native_path_exact": true
+    },
+    {
+      "key": "b08",
+      "source": "parent_front",
+      "boundary": 120,
+      "driver": "N",
+      "signature": "aba5803ad505f39d05b35ae29a4cd42c9645e06aa769e981882495ac27dc59de",
+      "native_path_exact": true
+    },
+    {
+      "key": "b09",
+      "source": "parent_front",
+      "boundary": 200,
+      "driver": "A",
+      "signature": "267e93fdd9d0da7828637980e5490115fda9d4170cb76c6aa637f89739938b7b",
+      "native_path_exact": true
+    },
+    {
+      "key": "b10",
+      "source": "native_right",
+      "boundary": 0,
+      "driver": "A",
+      "signature": "325247fd219b50482830e2bdb1c9c9edd4ed9d80d19111a25e81ebca5a26e73a",
+      "native_path_exact": true
+    },
+    {
+      "key": "b11",
+      "source": "native_right",
+      "boundary": 40,
+      "driver": "B",
+      "signature": "5da66b4e22bfc9a565afab61697e376753b3eb1a5b1b60e7c20899651874c03e",
+      "native_path_exact": true
+    },
+    {
+      "key": "b12",
+      "source": "native_right",
+      "boundary": 80,
+      "driver": "N",
+      "signature": "0e3b59e678d30adac65c4f5421f535c32995a53f429ee0a1ed6f3aa7daee55b1",
+      "native_path_exact": true
+    },
+    {
+      "key": "b13",
+      "source": "native_right",
+      "boundary": 120,
+      "driver": "A",
+      "signature": "9d2078b157f3772aa38ed9e8c7e33e6694cc597d32985dc76a360da2adc335c9",
+      "native_path_exact": true
+    },
+    {
+      "key": "b14",
+      "source": "native_right",
+      "boundary": 200,
+      "driver": "B",
+      "signature": "21805ceab498bdaea14fa5fe5e8177798563865a06768c8d29a609a531e7b9e0",
+      "native_path_exact": true
+    }
+  ],
+  "fields_sha256": "c0f388805edc37f04921ebfe097b9fd6a63258d7742d22dcc52db5d3ed97872a",
+  "sources": {
+    "/home/lzx/cl_binding/.server/k31_old_drift_20261130_02/case_805.jsonl.gz": "b78ba27935fcafd4c1fa907c66f1a5a0b3cf8aa3b9530e16f49c6e53b5aea44c",
+    "/home/lzx/cl_binding/.server/k25_factorial50_20261126_01/case_lf_right_1000_805.jsonl.gz": "4e1d71ddd5f593f69a5a308e66dd02112704645d461111498b1625cbd87807aa"
+  },
+  "protocol_sha256": "b7253669a83a25f61c3ada219c103f99161ab4706057b0fc8a0b886170ce1c45",
+  "frozen_fingerprints": [
+    "9f4f62616aa07bd3eff6dfb2d158a97715fe977ebc5f25d46862eaadceda404f",
+    "379c7b50494d89eb5758eec200a06e9684e426cc2bb6452d6d25ab6287549bdf"
+  ],
+  "native_paths_exact": true
+}

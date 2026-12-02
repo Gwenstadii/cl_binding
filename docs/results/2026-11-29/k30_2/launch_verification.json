@@ -1,0 +1,16 @@
+{
+  "checked_utc": "2026-11-29T06:33:09.425031+00:00",
+  "controller_pid": 1591717,
+  "workers": 8,
+  "phase_rows_emitted": 32,
+  "probe_banks_emitted": 14,
+  "micro_branches_emitted": 98,
+  "profiles_with_probes": [
+    "lf_right_1000",
+    "lr_front_1000"
+  ],
+  "no_failure_files": true,
+  "interpretation": "Emitted phase rows passed prefix assertions; emitted probe banks completed all7 physical branches after common-state and component gates. Not final results.",
+  "protocol_sha256": "e2907ddbcab1a21ec5f866a6d4d5732ca330630955eabae4534159626180983b",
+  "program_sha256": "dbfefb50aa046e76e459713277f014d4b19c4d8fe46c361b9e101459f3c0b105"
+}

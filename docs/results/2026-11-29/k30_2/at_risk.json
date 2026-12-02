@@ -1,0 +1,118 @@
+{
+  "lr_front_1000": {
+    "0": {
+      "n": 50,
+      "already_any_first": 0,
+      "at_risk_n": 50,
+      "at_risk_native_G": 39,
+      "at_risk_treated_G": 39,
+      "first_distribution": {
+        "left": 0,
+        "front": 39,
+        "right": 0,
+        "back": 0,
+        "none": 11
+      }
+    },
+    "40": {
+      "n": 50,
+      "already_any_first": 0,
+      "at_risk_n": 50,
+      "at_risk_native_G": 39,
+      "at_risk_treated_G": 41,
+      "first_distribution": {
+        "left": 0,
+        "front": 41,
+        "right": 0,
+        "back": 0,
+        "none": 9
+      }
+    },
+    "80": {
+      "n": 50,
+      "already_any_first": 0,
+      "at_risk_n": 50,
+      "at_risk_native_G": 39,
+      "at_risk_treated_G": 50,
+      "first_distribution": {
+        "left": 0,
+        "front": 50,
+        "right": 0,
+        "back": 0,
+        "none": 0
+      }
+    },
+    "120": {
+      "n": 50,
+      "already_any_first": 2,
+      "at_risk_n": 48,
+      "at_risk_native_G": 37,
+      "at_risk_treated_G": 32,
+      "first_distribution": {
+        "left": 0,
+        "front": 34,
+        "right": 0,
+        "back": 0,
+        "none": 16
+      }
+    }
+  },
+  "lf_right_1000": {
+    "0": {
+      "n": 50,
+      "already_any_first": 0,
+      "at_risk_n": 50,
+      "at_risk_native_G": 43,
+      "at_risk_treated_G": 49,
+      "first_distribution": {
+        "left": 0,
+        "front": 0,
+        "right": 49,
+        "back": 0,
+        "none": 1
+      }
+    },
+    "40": {
+      "n": 50,
+      "already_any_first": 0,
+      "at_risk_n": 50,
+      "at_risk_native_G": 43,
+      "at_risk_treated_G": 40,
+      "first_distribution": {
+        "left": 0,
+        "front": 4,
+        "right": 40,
+        "back": 0,
+        "none": 6
+      }
+    },
+    "80": {
+      "n": 50,
+      "already_any_first": 0,
+      "at_risk_n": 50,
+      "at_risk_native_G": 43,
+      "at_risk_treated_G": 0,
+      "first_distribution": {
+        "left": 0,
+        "front": 43,
+        "right": 0,
+        "back": 0,
+        "none": 7
+      }
+    },
+    "120": {
+      "n": 50,
+      "already_any_first": 43,
+      "at_risk_n": 7,
+      "at_risk_native_G": 0,
+      "at_risk_treated_G": 0,
+      "first_distribution": {
+        "left": 0,
+        "front": 0,
+        "right": 43,
+        "back": 0,
+        "none": 7
+      }
+    }
+  }
+}

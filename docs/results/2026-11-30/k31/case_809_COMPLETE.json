@@ -1,0 +1,16 @@
+{
+  "init": 809,
+  "parent_episodes": 2,
+  "banks": 6,
+  "branches": 24,
+  "weights_unchanged": true,
+  "fingerprints": [
+    "9f4f62616aa07bd3eff6dfb2d158a97715fe977ebc5f25d46862eaadceda404f",
+    "379c7b50494d89eb5758eec200a06e9684e426cc2bb6452d6d25ab6287549bdf"
+  ],
+  "protocol_sha256": "4a87178a6f355c118fa0b38a5037d43d0f0f2cb5a144c4e926176abc53832beb",
+  "files": {
+    "case_809.jsonl.gz": "6d523cbeaf930e721d1122b26e02ffc5e359562627ae31f2c35ee62fe9279933",
+    "fields_809.npz": "43845f4a6c6b587fd11a65a40aa62645b6e769a99d4583d55b3a3c64b6ac3129"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "profile": "lr_front_1000",
+  "init": 807,
+  "phase_episodes": 4,
+  "banks": 16,
+  "micro_branches": 112,
+  "weights_unchanged": true,
+  "weights_fingerprints": [
+    "192983db2e9099f30d2070f00e9ed59887368ff73cb8b19b37489d10dc8b6ec7",
+    "48d3709fababb46aa40340934bcedc0c236f835cbb406823261e495afc478d20"
+  ],
+  "protocol_sha256": "e2907ddbcab1a21ec5f866a6d4d5732ca330630955eabae4534159626180983b",
+  "files": {
+    "phase_lr_front_1000_807.jsonl.gz": "9f380adb32709d5948ff49108c00ded364b394d56f5476f469c8b35752dd760d",
+    "probe_lr_front_1000_807.jsonl.gz": "e6c0a761cd8e0335151d755d7994ac4113a94d73230c3d607555de1cee0bd1af",
+    "fields_lr_front_1000_807.npz": "09e90c084541bf22b3daf474e020836b0bfb779bb294e6fd98ab6873cbe0a8e1"
+  }
+}

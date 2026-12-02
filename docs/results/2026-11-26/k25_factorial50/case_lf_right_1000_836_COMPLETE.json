@@ -1,0 +1,18 @@
+{
+  "profile": "lf_right_1000",
+  "init": 836,
+  "episodes": 27,
+  "new_episodes": 27,
+  "sha256": "7385b92893ce5347886f2a329e931feaa44837d0457368ab388fc49a8c53b872",
+  "weights_unchanged": true,
+  "protocol_sha256": "d103ee8a37a7597a4975b4c8286efb2c6ee13ea392e5cf34d98644da65b4f0a0",
+  "gates": {
+    "archive_prefix_bitwise": [
+      "parallel150",
+      "native"
+    ],
+    "alpha1_native_identity": true,
+    "alpha1_whole_equals_mu": true,
+    "finite_full32": true
+  }
+}
